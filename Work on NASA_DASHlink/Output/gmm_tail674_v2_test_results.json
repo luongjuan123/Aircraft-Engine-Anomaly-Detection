@@ -1,0 +1,193 @@
+{
+  "evaluation_note": "V2 (spd26, k=1, reg_cov=0.002) tuned on Dev after V1 Test evaluation; thresholds frozen strictly on Dev",
+  "model_config": {
+    "feature_mode": "spd26",
+    "num_features": 26,
+    "k": 1,
+    "reg_cov": 0.002,
+    "trim_pct": 99.0,
+    "n_fit": 2186,
+    "seed": 42
+  },
+  "dev_summary": {
+    "roc_auc": 0.947604550552796,
+    "pr_auc": 0.8610860261633457,
+    "operating_points": {
+      "fn0_exact": {
+        "tau": 0.00021271705176946511,
+        "tp": 158,
+        "fp": 287,
+        "tn": 187,
+        "fn": 0,
+        "accuracy": 0.5458860759493671,
+        "recall": 1.0,
+        "specificity": 0.39451476793248946,
+        "precision": 0.3550561797752809,
+        "f1": 0.5240464344941956,
+        "f2": 0.7335190343546889,
+        "false_alarm_rate": 0.6054852320675106
+      },
+      "fn1_allow1": {
+        "tau": 1.0455310945379912e-05,
+        "tp": 157,
+        "fp": 187,
+        "tn": 287,
+        "fn": 1,
+        "accuracy": 0.7025316455696202,
+        "recall": 0.9936708860759493,
+        "specificity": 0.6054852320675106,
+        "precision": 0.4563953488372093,
+        "f1": 0.6254980079681275,
+        "f2": 0.8043032786885246,
+        "false_alarm_rate": 0.39451476793248946
+      },
+      "fn3_allow3": {
+        "tau": 9.821829555484185e-07,
+        "tp": 155,
+        "fp": 130,
+        "tn": 344,
+        "fn": 3,
+        "accuracy": 0.7895569620253164,
+        "recall": 0.9810126582278481,
+        "specificity": 0.7257383966244726,
+        "precision": 0.543859649122807,
+        "f1": 0.6997742663656885,
+        "f2": 0.8451472191930207,
+        "false_alarm_rate": 0.2742616033755274
+      },
+      "fn5_allow5": {
+        "tau": 4.130627669701837e-07,
+        "tp": 153,
+        "fp": 112,
+        "tn": 362,
+        "fn": 5,
+        "accuracy": 0.814873417721519,
+        "recall": 0.9683544303797469,
+        "specificity": 0.7637130801687764,
+        "precision": 0.5773584905660377,
+        "f1": 0.723404255319149,
+        "f2": 0.8528428093645485,
+        "false_alarm_rate": 0.23628691983122363
+      },
+      "max_f2": {
+        "tau": 9.488401897892051e-08,
+        "tp": 149,
+        "fp": 86,
+        "tn": 388,
+        "fn": 9,
+        "accuracy": 0.8496835443037974,
+        "recall": 0.9430379746835443,
+        "specificity": 0.8185654008438819,
+        "precision": 0.6340425531914894,
+        "f1": 0.7582697201017812,
+        "f2": 0.8592848904267589,
+        "false_alarm_rate": 0.18143459915611815
+      }
+    }
+  },
+  "test_summary": {
+    "n_test": 633,
+    "normal_0": 474,
+    "anomaly_1": 159,
+    "roc_auc": 0.9612557386619961,
+    "pr_auc": 0.9029490235227284,
+    "operating_points": {
+      "fn0_exact": {
+        "tau": 0.00021271705176946511,
+        "tp": 159,
+        "fp": 281,
+        "tn": 193,
+        "fn": 0,
+        "accuracy": 0.5560821484992101,
+        "recall": 1.0,
+        "specificity": 0.40717299578059074,
+        "precision": 0.3613636363636364,
+        "f1": 0.5308848080133556,
+        "f2": 0.7388475836431226,
+        "false_alarm_rate": 0.5928270042194093
+      },
+      "fn1_allow1": {
+        "tau": 1.0455310945379912e-05,
+        "tp": 157,
+        "fp": 159,
+        "tn": 315,
+        "fn": 2,
+        "accuracy": 0.7456556082148499,
+        "recall": 0.9874213836477987,
+        "specificity": 0.6645569620253164,
+        "precision": 0.49683544303797467,
+        "f1": 0.6610526315789473,
+        "f2": 0.8245798319327731,
+        "false_alarm_rate": 0.33544303797468356
+      },
+      "fn3_allow3": {
+        "tau": 9.821829555484185e-07,
+        "tp": 156,
+        "fp": 110,
+        "tn": 364,
+        "fn": 3,
+        "accuracy": 0.8214849921011058,
+        "recall": 0.9811320754716981,
+        "specificity": 0.7679324894514767,
+        "precision": 0.5864661654135338,
+        "f1": 0.7341176470588235,
+        "f2": 0.8647450110864745,
+        "false_alarm_rate": 0.2320675105485232
+      },
+      "fn5_allow5": {
+        "tau": 4.130627669701837e-07,
+        "tp": 154,
+        "fp": 96,
+        "tn": 378,
+        "fn": 5,
+        "accuracy": 0.8404423380726699,
+        "recall": 0.9685534591194969,
+        "specificity": 0.7974683544303798,
+        "precision": 0.616,
+        "f1": 0.7530562347188264,
+        "f2": 0.8690744920993227,
+        "false_alarm_rate": 0.20253164556962025
+      },
+      "max_f2": {
+        "tau": 9.488401897892051e-08,
+        "tp": 150,
+        "fp": 81,
+        "tn": 393,
+        "fn": 9,
+        "accuracy": 0.8578199052132701,
+        "recall": 0.9433962264150944,
+        "specificity": 0.8291139240506329,
+        "precision": 0.6493506493506493,
+        "f1": 0.7692307692307693,
+        "f2": 0.8650519031141869,
+        "false_alarm_rate": 0.17088607594936708
+      }
+    },
+    "missed_at_fn3_threshold": [
+      {
+        "test_pos": 23,
+        "row_674data": 2169,
+        "flight_record": 674200302011801,
+        "p_x": 2.479326811431349e-05
+      },
+      {
+        "test_pos": 361,
+        "row_674data": 617,
+        "flight_record": 674200110060603,
+        "p_x": 7.5602136707819265e-06
+      },
+      {
+        "test_pos": 439,
+        "row_674data": 1954,
+        "flight_record": 674200211190535,
+        "p_x": 0.00013426002972631926
+      }
+    ]
+  },
+  "artifacts": {
+    "model_path": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_v2_spd26_model.pkl",
+    "results_json": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_v2_test_results.json",
+    "predictions_csv": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_v2_test_predictions.csv",
+    "plot_path": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_v2_test_evaluation.png"
+  }
+}

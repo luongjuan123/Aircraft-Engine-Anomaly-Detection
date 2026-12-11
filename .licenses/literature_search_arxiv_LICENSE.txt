@@ -1,0 +1,3 @@
+Notification to check arXiv API terms of use (https://info.arxiv.org/help/api/index.html) and paper licenses.
+Date: 2026-11-20T21:30:57+07:00
+Acknowledged by assistant for literature-search-arxiv.

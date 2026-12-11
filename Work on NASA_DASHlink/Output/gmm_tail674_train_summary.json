@@ -1,0 +1,23 @@
+{
+  "splits_path": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Data/processed/tail_674/674_gmm_splits.npz",
+  "model_path": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_model.pkl",
+  "evaluation_mode": "TRAIN_ONLY (no validation, no test)",
+  "n_train_total": 2209,
+  "n_train_fit": 2164,
+  "n_features": 105,
+  "k": 16,
+  "max_iter": 50,
+  "eps": 0.0001,
+  "reg_cov": 0.1,
+  "trim_pct": 98.0,
+  "maha_cutoff": 291.2428733024377,
+  "seed": 42,
+  "train_fit_log_likelihood_clipped": -59319.32615633836,
+  "train_fit_pred_min": 4.37612861913461e-44,
+  "train_fit_pred_median": 1.7541762612401108e-23,
+  "train_fit_pred_max": 0.4541233045994784,
+  "phi_min": 0.0036968576709796672,
+  "phi_max": 0.43906922311440477,
+  "phi_sum": 0.9999999999999999,
+  "runtime_sec": 15.79
+}

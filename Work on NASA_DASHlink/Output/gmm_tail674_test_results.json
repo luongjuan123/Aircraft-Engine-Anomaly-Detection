@@ -1,0 +1,117 @@
+{
+  "evaluation_mode": "FINAL_HELD_OUT_TEST (frozen Dev model & thresholds, zero refit/retune)",
+  "model_checkpoint": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_dev_tuned_model.pkl",
+  "model_config": {
+    "feature_mode": "phase32",
+    "k": 2,
+    "reg_cov": 0.003,
+    "trim_pct": 99.0,
+    "seed": 42
+  },
+  "test_samples": {
+    "total": 633,
+    "normal_0": 474,
+    "anomaly_1": 159
+  },
+  "ranking_metrics_test": {
+    "roc_auc": 0.9357402542260436,
+    "pr_auc": 0.8495053460079132
+  },
+  "frozen_operating_points_test": {
+    "fn0_safe_margin_110pct": {
+      "tau": 0.02097381101371654,
+      "tp": 156,
+      "fp": 229,
+      "tn": 245,
+      "fn": 3,
+      "accuracy": 0.6334913112164297,
+      "recall": 0.9811320754716981,
+      "specificity": 0.5168776371308017,
+      "precision": 0.4051948051948052,
+      "f1": 0.5735294117647058,
+      "f2": 0.7639569049951028,
+      "false_alarm_rate": 0.4831223628691983
+    },
+    "fn0_exact": {
+      "tau": 0.01906710092156049,
+      "tp": 156,
+      "fp": 226,
+      "tn": 248,
+      "fn": 3,
+      "accuracy": 0.6382306477093207,
+      "recall": 0.9811320754716981,
+      "specificity": 0.5232067510548524,
+      "precision": 0.4083769633507853,
+      "f1": 0.5767097966728281,
+      "f2": 0.7662082514734774,
+      "false_alarm_rate": 0.4767932489451477
+    },
+    "fn1_allow1": {
+      "tau": 0.012750487122645654,
+      "tp": 156,
+      "fp": 219,
+      "tn": 255,
+      "fn": 3,
+      "accuracy": 0.6492890995260664,
+      "recall": 0.9811320754716981,
+      "specificity": 0.5379746835443038,
+      "precision": 0.416,
+      "f1": 0.5842696629213483,
+      "f2": 0.771513353115727,
+      "false_alarm_rate": 0.4620253164556962
+    },
+    "fn3_allow3": {
+      "tau": 0.006035813472440883,
+      "tp": 156,
+      "fp": 211,
+      "tn": 263,
+      "fn": 3,
+      "accuracy": 0.6619273301737757,
+      "recall": 0.9811320754716981,
+      "specificity": 0.5548523206751055,
+      "precision": 0.4250681198910082,
+      "f1": 0.5931558935361216,
+      "f2": 0.7776669990029911,
+      "false_alarm_rate": 0.4451476793248945
+    },
+    "max_f2": {
+      "tau": 5.292777242246414e-09,
+      "tp": 141,
+      "fp": 77,
+      "tn": 397,
+      "fn": 18,
+      "accuracy": 0.8499210110584519,
+      "recall": 0.8867924528301887,
+      "specificity": 0.8375527426160337,
+      "precision": 0.6467889908256881,
+      "f1": 0.7480106100795756,
+      "f2": 0.8255269320843092,
+      "false_alarm_rate": 0.16244725738396623
+    }
+  },
+  "missed_anomalies_at_tau_safe": [
+    {
+      "test_pos": 8,
+      "data_row_674": 2336,
+      "flight_record": 674200303251443,
+      "p_x": 0.057861027796671655
+    },
+    {
+      "test_pos": 361,
+      "data_row_674": 617,
+      "flight_record": 674200110060603,
+      "p_x": 0.04116885756525358
+    },
+    {
+      "test_pos": 439,
+      "data_row_674": 1954,
+      "flight_record": 674200211190535,
+      "p_x": 0.16136453153685204
+    }
+  ],
+  "artifacts": {
+    "results_json": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_test_results.json",
+    "predictions_csv": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_test_predictions.csv",
+    "plot_path": "/home/juan/Work Space/Aircraft-Engine-Anomaly-Detection/Work on NASA_DASHlink/Output/gmm_tail674_test_evaluation.png"
+  }
+}
